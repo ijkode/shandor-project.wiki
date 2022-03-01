@@ -1,12 +1,13 @@
-### **About**
+### **About The Organization**
 
-Aharon Shandor is a non-profit organization for at-risk young people.
-The organization provides housing, treatment, assistance and guidance.
-The purpose of the organiztion is to give the peopel hope, chance to look forward with the knowledge that they have someone that will take care about them.
+Aharon Shandor is a non-profit for at-risk youth at the ages of 18-28. <br>
+The organization has multiple projects, offering housing, assistance, guidance and counseling. <br>
+Their purpose is to give the youth a better chance for the future, knowing that they have someone that will care about them.
 
 
 # The Project
 
-We will develope a website for the organization.
-The website will contain database of the people who wants to join and data about the organization itself.
-People who wants to join will have an option to fill and submit their files, as well as professionals who wants to recommend about someone.
+We will develop a website for the organization, including an integrated database and automatic email notifications.<br>
+The website will contain relevant information about the Aharon Shandor Organization and their available projects, as well as a database of the applications and their pending status.<br>
+Anyone who needs assistance from the organization, either for themselves or for someone in their care, would be able to fill an application form and upload their files.
+They would then be notified via automatic emails as the status of their application changes (submitted, reviewd, accepted, etc.)
