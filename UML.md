@@ -3,16 +3,16 @@
 ![](https://github.com/ijkode/shendor-project/blob/main/Uml.png?raw=true)
 
 
-### Functional requierments
+### Functional requirements
 
-1) Support different web browsers.
+1) Support different web browsers - Chrome, Firefox, Explorer, Edge.
 2) Mobile optimization.
-3) Proffesional users can submit application for the 2 projects.
-4) Regular user can submit for the assistance project.
-6) Support pdf and jpg formats.
-7) The system will send email verification.
+3) Only proffesional users will have permissions to submit applications for all projects.
+4) Private users will only be able to submit applications for the academic studies assistance project.
+5) Supported files for the applications - pdf and jpg formats.
+6) Automatic E-mail verifications will be sent to applicants at various stages - after submission, after approval/reject from supervisor, etc.
 
-### Non functional requierments
+### Non functional requirements
 
-1) The application page should have text boxes with neccessary information and optional information.
-2) 
+1) The Fill Application page should have specific instructions regarding how to fill the application. 
+2) The Fill Application page should 
