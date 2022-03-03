@@ -1,1 +1,1 @@
-Welcome to the shendor-project wiki!
+Welcome to the shandor-project wiki!
