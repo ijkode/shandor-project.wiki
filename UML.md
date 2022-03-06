@@ -1,6 +1,6 @@
 ### UML
 
-![](https://raw.githubusercontent.com/ijkode/shandor-project/db9d55ba181e2c6f8c4f050fb522047b97b6eca1/Uml.png)
+![](https://github.com/ijkode/shandor-project/blob/main/Uml.png?raw=true)
 
 
 ### Functional requirements
