@@ -19,3 +19,5 @@
 1) The Fill Application page should have several non-optional fields, i.g. ID, full name, date of birth, etc.
 2) The automatic E-mail verifications will be sent up to 12 hours after the application status has been updated. 
 3) After pressing Submit, the application has to be saved into the DB in under 1 minute. 
+4) Any error messages in the Fill Application process will be shown in both Hebrew and English, in red font.
+5) The website will be easy-to-use. This requirement will be considered as fulfilled if the head of the organization (Galit) and the assisting social worker (Yael) both can operate the all the functions in the website using only the built-in instructions.
