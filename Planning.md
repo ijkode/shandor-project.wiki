@@ -1,9 +1,10 @@
 ### • UML
-------------------------------------------------------------------------------------------------------------------
+
 ![](https://raw.githubusercontent.com/ijkode/shandor-project/8a899498e59dc2578e9d01e4aac896e0d8c668c2/Uml.png)
 
-### • Use Cases
 ------------------------------------------------------------------------------------------------------------------
+### • Use Cases
+
 | Use cases elements  |                          Details                           |
 | ------------------- | ---------------------------------------------------------- |
 | Name                | Fill Application                                           |
@@ -18,8 +19,9 @@
 | Exception Flow      | If the user details are wrong, an error message will appear|
 | Post Conditions     | Perform Login                                              |
 
-### • Functional requirements
 ------------------------------------------------------------------------------------------------------------------
+### • Functional requirements
+
 1) Support different web browsers - Chrome, Edge.
 2) Only professional users will have permissions to submit applications for all projects.
 3) Private users will only be able to submit applications for the academic studies assistance project.
@@ -28,9 +30,9 @@
 6) Automatic E-mail verifications will be sent to applicants at various stages - after submission, after approval/reject from supervisor, etc.
 7) Only a user logging in with Supervisor permissions will be able to review applications.
 
-
-### • Non functional requirements
 ------------------------------------------------------------------------------------------------------------------
+### • Non functional requirements
+
 1) The Fill Application page should have several non-optional fields, i.g. ID, full name, date of birth, etc.
 2) The automatic E-mail verifications will be sent up to 12 hours after the application status has been updated. 
 3) After pressing Submit, the application has to be saved into the DB in under 1 minute. 
