@@ -49,3 +49,12 @@
 | Customer will not be satisfied with the final result | Product | Low | Initiate meeting at each stage of the development process to get the customer approval and changes | High |
 | Late feature changed from the customer | Development | Low | We will try to apply the feature in the system | Low |
 | Delays in schedule | Development and Product | Medium | Work in agile to measure the team performance and plan correctly | Medium |
+
+------------------------------------------------------------------------------------------------------------------
+### • Architecture and Design
+
+## High Level Architecture
+![](https://github.com/ijkode/shandor-project/blob/main/Architecture.png?raw=true)
+
+## Database Architecture
+![](https://github.com/ijkode/shandor-project/blob/main/Design.png?raw=true)
