@@ -44,4 +44,5 @@
 | The Risk | Risk Type| Probability | Prevention Program |
 | -------- | -------- | ----------- |------------------- |
 | Lack of coordination between group members | Development | Medium | We will talk twice a week to be coordinated |
-| Lack of coordination between group members | Development | Medium | We will talk twice a week to be coordinated |
+| The organization change their needs | Development and Product | Low | Expectation management with the organization and we will try to make our project modular and easy to change |
+| Working with new tools in an unfamiliar environment | Technology | Medium | Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials |
