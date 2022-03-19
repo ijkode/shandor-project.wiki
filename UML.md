@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/ijkode/shandor-project/8a899498e59dc2578e9d01e4aac896e0d8c668c2/Uml.png)
 
 
-### Functional requirements
+### • Functional requirements
 
 1) Support different web browsers - Chrome, Edge.
 2) Only professional users will have permissions to submit applications for all projects.
@@ -14,7 +14,7 @@
 7) Only a user logging in with Supervisor permissions will be able to review applications.
 
 
-### Non functional requirements
+### • Non functional requirements
 
 1) The Fill Application page should have several non-optional fields, i.g. ID, full name, date of birth, etc.
 2) The automatic E-mail verifications will be sent up to 12 hours after the application status has been updated. 
