@@ -1,6 +1,6 @@
 ### • UML
 
-![](https://raw.githubusercontent.com/ijkode/shandor-project/8a899498e59dc2578e9d01e4aac896e0d8c668c2/Uml.png)
+![](https://github.com/ijkode/shandor-project/blob/main/Uml.png?raw=true)
 
 ------------------------------------------------------------------------------------------------------------------
 ### • Use Cases
