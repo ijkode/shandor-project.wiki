@@ -53,8 +53,8 @@
 ------------------------------------------------------------------------------------------------------------------
 ### • Architecture and Design
 
-## High Level Architecture
+    • High Level Architecture
 ![](https://github.com/ijkode/shandor-project/blob/main/Architecture.png?raw=true)
 
-## Database Architecture
+    • Database Architecture
 ![](https://github.com/ijkode/shandor-project/blob/main/Design.png?raw=true)
