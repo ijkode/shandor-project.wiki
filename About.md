@@ -1,4 +1,4 @@
-### • About The Organization
+### • The Organization
 
 Aharon Shandor is a non-profit for at-risk youth at the ages of 18-28. <br>
 The organization has multiple projects, offering housing, assistance, guidance and counseling. <br>
