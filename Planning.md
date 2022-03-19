@@ -10,11 +10,11 @@
 | Brief Description   | This use case let the user submit his application          |
 | Actors              | Private Person/Proffesional                                |
 | Preconditions       | The user need to perform login (login must be correct)     |
-| Basic Flow          | * Click on choose relevant project button                  |                                   
+| :Basic Flow          | * Click on choose relevant project button                  |                                   
 |                     | * Fill details in the empty blocks                         |
 |                     | * Add necessary jpeg and pdf files                         |
 |                     | * Click submit button                                      |
-| Alternate Flows     | Click back button                                          |
+| :Alternate Flows     | Click back button                                          |
 | Exception Flow      | If the user details are wrong, an error message will appear|
 | Post Conditions     | Perform Login                                              |
 
