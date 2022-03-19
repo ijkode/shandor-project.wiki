@@ -41,7 +41,7 @@
 ------------------------------------------------------------------------------------------------------------------
 ### • Risks Management
 
-| The Risk | Risk Type| Probability | Prevention Program | Severity |
+| The Risk | Risk Type | Probability | Response | Severity |
 | -------- | -------- | ----------- |------------------- | -------- |
 | Lack of coordination between group members | Development | Medium | We will talk twice a week to be coordinated | Medium |
 | Change requirements | Development and Product | Low | Expectation management with the client | Low |
