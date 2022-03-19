@@ -46,6 +46,6 @@
 | Lack of coordination between group members | Development | Medium | We will talk twice a week to be coordinated | Medium |
 | Change requirements | Development and Product | Low | Expectation management with the client | Low |
 | Working with new tools in an unfamiliar environment | Technology | High | Getting familiar with the software tools used for development by attending classes, hands down experience, and various tutorials | Medium |
-| Customer will not be satisfied with the final result | Production | Low | Initiate meeting at each stage of the development process to get the customer approval and changes | High |
+| Customer will not be satisfied with the final result | Product | Low | Initiate meeting at each stage of the development process to get the customer approval and changes | High |
 | Late feature changed from the customer | Development | Low | We will try to apply the feature in the system | Low |
 | Delays in schedule | Development and Product | Medium | Work in agile to measure the team performance and plan correctly | Medium |
