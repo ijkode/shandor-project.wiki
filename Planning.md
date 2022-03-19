@@ -44,5 +44,6 @@
 ------------------------------------------------------------------------------------------------------------------
 ### • Risks Management
 
-| The Risk | Risk Type| Severity | Probability | Prevention Program |
-| -------- | -------- | -------- | ----------- |------------------- |
+| The Risk | Risk Type| Probability | Prevention Program |
+| -------- | -------- | ----------- |------------------- |
+| Lack of coordination between group members | Development | Medium | We will talk twice a week to be coordinated |
