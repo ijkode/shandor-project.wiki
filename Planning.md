@@ -2,6 +2,21 @@
 
 ![](https://raw.githubusercontent.com/ijkode/shandor-project/8a899498e59dc2578e9d01e4aac896e0d8c668c2/Uml.png)
 
+### Use Cases:
+
+| Use cases elements  |                          Details                           |
+| ------------------- | ---------------------------------------------------------- |
+| Name                | Fill Application                                           |
+| Brief Description   | This use case let the user submit his application          |
+| Actors              | Private Person/Proffesional                                |
+| Preconditions       | The user need to perform login (login must be correct)     |
+| Basic Flow          | * Click on choose relevant project button                  |                                   
+|                     | * Fill details in the empty blocks                         |
+|                     | * Add necessary jpeg and pdf files                         |
+|                     | * Click submit button                                      |
+| Alternate Flows     | Click back button                                          |
+| Exception Flow      | If the user details are wrong, an error message will appear|
+| Post Conditions     | Perform Login                                              |
 
 ### • Functional requirements
 
