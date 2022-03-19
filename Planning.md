@@ -3,7 +3,7 @@
 ![](https://raw.githubusercontent.com/ijkode/shandor-project/8a899498e59dc2578e9d01e4aac896e0d8c668c2/Uml.png)
 
 ### • Use Cases
-
+------------------------------------------------------------------------------------------------------------------
 | Use cases elements  |                          Details                           |
 | ------------------- | ---------------------------------------------------------- |
 | Name                | Fill Application                                           |
@@ -19,7 +19,7 @@
 | Post Conditions     | Perform Login                                              |
 
 ### • Functional requirements
-
+------------------------------------------------------------------------------------------------------------------
 1) Support different web browsers - Chrome, Edge.
 2) Only professional users will have permissions to submit applications for all projects.
 3) Private users will only be able to submit applications for the academic studies assistance project.
@@ -30,7 +30,7 @@
 
 
 ### • Non functional requirements
-
+------------------------------------------------------------------------------------------------------------------
 1) The Fill Application page should have several non-optional fields, i.g. ID, full name, date of birth, etc.
 2) The automatic E-mail verifications will be sent up to 12 hours after the application status has been updated. 
 3) After pressing Submit, the application has to be saved into the DB in under 1 minute. 
