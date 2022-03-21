@@ -61,4 +61,4 @@
 
 ![](https://github.com/ijkode/shandor-project/blob/main/database2.png?raw=true)
 
-![](https://github.com/ijkode/shandor-project/blob/main/database3.png?raw=true)
+![](https://raw.githubusercontent.com/ijkode/shandor-project/e149abc2362380bd36e5dc733d50d8b354a06973/database3.png)
