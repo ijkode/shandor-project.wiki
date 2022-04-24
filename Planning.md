@@ -1,6 +1,6 @@
 ### • UML
 
-![](https://raw.githubusercontent.com/ijkode/shandor-project/c887f2031fce679e992b8dea3cbfc491fd82a7d5/Uml.png)
+![](https://github.com/ijkode/shandor-project/blob/main/Uml.png?raw=true)
 
 ------------------------------------------------------------------------------------------------------------------
 ### • Use Cases
@@ -54,11 +54,11 @@
 ### • Architecture and Design
 
       High Level Architecture
-![](https://raw.githubusercontent.com/ijkode/shandor-project/02e680b1019cdf447003c7b1143dccbf67102f8d/Architecture.png)
+![](https://github.com/ijkode/shandor-project/blob/main/Architecture.png?raw=true)
 
       Database Architecture
 ![](https://github.com/ijkode/shandor-project/blob/main/database1.png?raw=true)
 
 ![](https://github.com/ijkode/shandor-project/blob/main/database2.png?raw=true)
 
-![](https://raw.githubusercontent.com/ijkode/shandor-project/e149abc2362380bd36e5dc733d50d8b354a06973/database3.png)
+![](https://github.com/ijkode/shandor-project/blob/main/database3.png?raw=true)
