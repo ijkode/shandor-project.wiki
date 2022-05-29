@@ -1,6 +1,6 @@
 ## Project Summary and Risk Management
 
-**The proccess**
+**The Proccess**
 
 At the beginning of the project, many questions and concerns arose, how will we be able to raise a project as a team? What exactly is it to program the same code with other people with different minds? Will team members contribute equally? And up to lots of questions.
 Towards the end of the project, we found the answers to these questions. We went through a process of learning and deep understanding of what it is to work as a team, we were able to learn a new environment (React), we learned about ourselves and our abilities, we understood what expected of us in the proffessional life and how to produce healthy dynamics - In the interpersonal relations and in the proffessional aspect.
