@@ -1,0 +1,1 @@
+![](https://github.com/ijkode/shandor-project/blob/main/src/footer.jpeg?raw=true)
