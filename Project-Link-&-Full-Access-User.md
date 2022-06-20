@@ -1,10 +1,10 @@
 ## Resources
 
-# Link
+### Link
 
 [Shandor Website](https://shandor-project.web.app/)
 
-# Admin User
+### Admin User
 
 email: shandorproj@gmail.com
 
