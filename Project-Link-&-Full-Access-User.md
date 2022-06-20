@@ -6,6 +6,6 @@
 
 ### Admin User
 
-email: shandorproj@gmail.com
+Email: shandorproj@gmail.com
 
-password: shandor123456789
+Password: shandor123456789
